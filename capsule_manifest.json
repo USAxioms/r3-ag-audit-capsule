@@ -1,0 +1,23 @@
+{
+  "capsule_name": "AG-R3 audit of Reynolds and Pan 2025 (PLoS Comput Biol 21(12):e1013784)",
+  "audit_author": {"name": "Michael Aaron Russell", "orcid": "0009-0001-3360-6709", "contact": "MICHAEL@USAXIOMS.COM", "affiliation": "Foundation for Aligned Intelligence, Truth, and Humanity (FAITH) / USAxioms"},
+  "methodology_reference": "R3 / AG-R3 as described by the author (U.S. Patent Application No. 19/383,582, as cited by the author; no patent target value is used as a measurement here)",
+  "target": {"title": "Benchmarking interpretability of deep learning for predictive genomics: Recall, precision, and variability of feature attribution", "authors": "Justin Reynolds, Chongle Pan", "venue": "PLoS Comput Biol 21(12): e1013784", "doi": "10.1371/journal.pcbi.1013784", "published": "2025-12-05", "code": "https://github.com/thepanlab/SNPBench (not fetched)", "data": "UK Biobank, approved applicants only (not in capsule)"},
+  "scope": "Arithmetic and internal-consistency audit of published Tables 1-4 and prose. No DNN retraining; no UKB data.",
+  "failure_summary": {
+    "B0": "Raw data and code not in capsule (declared gap)",
+    "B1": "Recall benchmark implies 552,600 real SNPs; precision benchmark K counts imply 585,126-585,127 real SNPs (N_total 1,170,251-1,170,255)",
+    "B2": "Naive tau reading (median of 4 base algorithms) misses Table 4 by up to 0.0205",
+    "T1_to_T6": "Six prose claims contradicted by the paper's own Tables 1 and 2 (T3 minor)"
+  },
+  "proving_claim_summary": "Conditional on transcribed Tables 1-4 and conditions C1-C4 (manuscript Sec 5), Table 4 recall, ensemble score and composite are reproduced within 6e-4 (observed max diffs 0, 4.8e-5, 1.6e-5), tau=median of the 8 Table-3 medians is the only tested reading that reproduces them, and the published ranking is preserved.",
+  "csl_reference": "csl_ledger.jsonl (10 states S0-S9)",
+  "files": ["README.md", "capsule_manifest.json", "csl_ledger.jsonl", "run_audit.py", "SHA256SUMS.txt"],
+  "commands": {
+    "run": "python3 run_audit.py",
+    "expected_exit_code": 0,
+    "verify_sha256": "sha256sum -c SHA256SUMS.txt",
+    "verify_python": "python3 -c \"import hashlib;[print(hashlib.sha256(open(f,'rb').read()).hexdigest()+'  '+f) for f in ['README.md','capsule_manifest.json','csl_ledger.jsonl','run_audit.py']]\""
+  },
+  "requirements": "Python >= 3.8, standard library only"
+}
