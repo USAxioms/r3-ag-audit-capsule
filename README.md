@@ -1,4 +1,6 @@
-AG-R3 Reproducibility Capsule | Independent Research Audit | CSL Evidence Ledgers | Cryptographic Integrity
+# AG-R3 reproducibility capsule: audit of Reynolds & Pan, PLoS Comput Biol 21(12):e1013784
+
+Audit author: Michael Aaron Russell (ORCID 0009-0001-3360-6709, MICHAEL@USAXIOMS.COM).
 
 Audit Deep Learning is an AG-R3 reproducibility and verification capsule documenting an executable audit of the published research of Reynolds and Pan:
 
