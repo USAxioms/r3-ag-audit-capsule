@@ -1,0 +1,31 @@
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+​LaTeX build artifacts (for the manuscript directory)
+​*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+​OS generated files
+​.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+​IDE / Editor files
+​.vscode/
+.idea/
+*.swp
+*.swo
